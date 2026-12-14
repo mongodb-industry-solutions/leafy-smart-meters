@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "author": "Humza Akhtar",
   "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "dev": "next dev -p ${PORT:-4082}",
     "build": "next build",
@@ -18,11 +21,11 @@
     "@leafygreen-ui/toggle": "^12.1.5",
     "@leafygreen-ui/tooltip": "^14.3.1",
     "@leafygreen-ui/typography": "^22.2.4",
-    "axios": "^1.12.0",
+    "axios": "^1.20.0",
     "dotenv": "^16.4.7",
-    "mongodb": "^6.13.0",
+    "mongodb": "^7.9.0",
     "mqtt": "^5.10.3",
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "recharts": "^3.7.0"
@@ -31,6 +34,7 @@
     "license-checker": "^25.0.1"
   },
   "overrides": {
-    "lodash": "^4.17.23"
+    "lodash": "^4.17.23",
+    "postcss": "^8.5.23"
   }
 }
